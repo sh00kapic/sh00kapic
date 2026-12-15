@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="278" viewBox="0 0 630 278" role="img">
+<title>TinyVM — Assemble and run programs on a 64-bit CPU I designed from scratch. C++, Bytecode, CMake.</title>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format("woff2");font-weight:600}
+text{font-family:JB,"Courier New",monospace;font-weight:600;font-variant-ligatures:none}
+.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .pop,.line,.flip,.rise,.draw,.shine,.light,.streak,.noise {
+    animation:pop 12s cubic-bezier(.26,.65,.32,1) var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .line{animation-name:line}
+  .flip{animation-name:flip}
+  .rise{animation-name:rise}
+  .draw{animation-name:draw;transform-origin:top}
+  .shine{animation-name:shine}
+  .light{animation-name:light}
+  .streak{animation-name:streak}
+  .noise{animation-name:noise}
+}
+@keyframes pop {0%,89%,100%{opacity:0;transform:scale(.23)}2.7%,85%{opacity:1;transform:scale(1)}}
+@keyframes line {0%,90%,100%{opacity:0;transform:translateY(7px)}3%,85%{opacity:1;transform:translateY(0)}}
+@keyframes flip {0%,90%,100%{opacity:0;transform:scaleX(0)}3.5%,85%{opacity:1;transform:scaleX(1)}}
+@keyframes rise {0%,89%,100%{opacity:0;transform:translateY(-28px)}2.8%,85%{opacity:1;transform:translateY(0)}}
+@keyframes draw {0%,89%,100%{transform:scaleY(0)}2%,85%{transform:scaleY(1)}}
+@keyframes light {0%,88%,100%{opacity:0;transform:scale(.65)}2%,84%{opacity:1;transform:scale(1)}}
+@keyframes shine {0%,8%,14%,100%{opacity:0}10%{opacity:.68}}
+@keyframes noise {0%,85%,100%{opacity:1}2%,81%{opacity:0}}
+@keyframes streak {0%,14%,89%,100%{opacity:0}16%{opacity:1;transform:scale(1.16)}18%,85%{opacity:1;transform:scale(1)}}</style>
+<rect x="1" y="1" width="628" height="276" rx="24" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="37" y="61" font-size="24" text-anchor="start" fill="#FF5A5E">02</text><text x="91" y="63" font-size="34" text-anchor="start" fill="#FBF3EC">TinyVM</text><g transform="translate(562 34) scale(1.3333333333333333)"><g fill="none" stroke="#A98F8B" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M5 5h14v14"/></g></g><g class="line" style="--d:200ms"><text x="37" y="116" font-size="23" text-anchor="start" fill="#FBF3EC">Assemble and run programs on a 64-bit</text></g><g class="line" style="--d:340ms"><text x="37" y="149" font-size="23" text-anchor="start" fill="#FBF3EC">CPU I designed from scratch.</text></g><circle cx="47" cy="224" r="8" fill="#f34b7d"/><text x="69" y="232" font-size="22" text-anchor="start" fill="#A98F8B">C++</text><g class="pop" style="--d:695ms"><rect x="502" y="204" width="90" height="40" rx="10" fill="#211113" stroke="#2E1A1C" stroke-width="2"/><text x="547" y="231" font-size="20" text-anchor="middle" fill="#A98F8B">CMake</text></g><g class="pop" style="--d:555ms"><rect x="364" y="204" width="126" height="40" rx="10" fill="#211113" stroke="#2E1A1C" stroke-width="2"/><text x="427" y="231" font-size="20" text-anchor="middle" fill="#A98F8B">Bytecode</text></g>
+</svg>

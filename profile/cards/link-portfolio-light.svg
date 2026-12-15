@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="94" viewBox="0 0 295 94" role="img">
+<title>Portfolio</title>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAO4AA8AAAAAB2gAAANeAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAZBEICoQEgyoLFgABNgIkAygEIAWEHAcgG/EFyC4GHFemRutCF6OLrm/qxfDOjwqD/6f9fr/2mftsBnGveFWpJqFbhUQjJEIyDZGO//SzZX7eTl+MgrxUQOIfXSGs8ibM4GjxwHM//y7r+PTZcKNRWhSPIrG07Il8AE9a5AJSfv8DxJYdOpcu0ge2HcloxqOg9euSniopKQroCVq//URenyL18Qn1h7ELXAIkAmkAQCRJcEmlwCtjMOr0MguBLgL8CLTwDRrYp8KDtMkIXEAfL4ouoRIUWBhywOh2zQVGYoEhxZLKn2GkBcAzjDTFnu8X3DPiXQX6+n+HBfYFVWJEkgzkEahjl7WmiQC2j1I9oYQYRyySBYAAGHAgjyOQJzIFyJLFgSkqiB6uQdNH6btuyYJ5s6ZNJRBG9FEJgAeQF685BbgGSGNmAKxnECHE0IkKqTzPy8kwzWWzYuH49ZXry4tnmgvH74T+NyYzOK+gw3cWCx9uAIGPBtXo6VoZ6eHbm9Ly6OCEhWWpdrTeZ9GovzD5XDj2xJx4AAePLEogzG5NMfB1YbRwND4MCjMXH7CwG56a+hm5jBM4OM79+g6FhssT48MVKDS122akOzQ2JgSLjQ7thsf+Be1CcXJFfva6etXyy6Lwffd+g4ndxXQDmR/vaaGnnu3plRV8fYTcfOycbTcReKWTFkFYbfxEPFarCEpKlmfYuElEfvPK4HlsQjIXHLQhmcA2YSXAkY1jbFl2eVaZUi91bbeVTAYGdWHloOkXFWbYzKLZxabFN/RWxUJnEHg9XKbsHaZdXKYd7KfAAiIQl6qQBZgAVnN8BKwRlfzv3dTwmv/pJPcbeH06Wwjrv17+HPFxjJbWrYszAMLvVKDSwrzFExBYhi8b5S6ai2JkNmqNpqOyX/IF7xAB3gkknUN8DjjHgLeHRPEUcA+/UiAdzoHJcAacAVv9UTuIKTEhxLWpqRGkKYBoJunPOwsPZuAMpIzSNJHSQ+RKKCFqGk3SKTWJ10AKMWqUBWeE8zFLyQCJh9NTKKbUoBHS3rXXo0OPbt3a9PUaES9iTjR/NbVmelINoxL2XNy+PQGuTruG02Ts9ehy/SpzJVTZwXz+lIYwo6UkH+sPa4YZDVxDL6tpzmNN6jQK16nTJtRap5mMr9UbHuW3wrh+d5D04FjyfiYQCAAAAA==) format("woff2");font-weight:600}
+text{font-family:JB,"Courier New",monospace;font-weight:600;font-variant-ligatures:none}
+.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .pop,.line,.flip,.rise,.draw,.shine,.light,.streak,.noise {
+    animation:pop 12s cubic-bezier(.26,.65,.32,1) var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .line{animation-name:line}
+  .flip{animation-name:flip}
+  .rise{animation-name:rise}
+  .draw{animation-name:draw;transform-origin:top}
+  .shine{animation-name:shine}
+  .light{animation-name:light}
+  .streak{animation-name:streak}
+  .noise{animation-name:noise}
+}
+@keyframes pop {0%,89%,100%{opacity:0;transform:scale(.23)}2.7%,85%{opacity:1;transform:scale(1)}}
+@keyframes line {0%,90%,100%{opacity:0;transform:translateY(7px)}3%,85%{opacity:1;transform:translateY(0)}}
+@keyframes flip {0%,90%,100%{opacity:0;transform:scaleX(0)}3.5%,85%{opacity:1;transform:scaleX(1)}}
+@keyframes rise {0%,89%,100%{opacity:0;transform:translateY(-28px)}2.8%,85%{opacity:1;transform:translateY(0)}}
+@keyframes draw {0%,89%,100%{transform:scaleY(0)}2%,85%{transform:scaleY(1)}}
+@keyframes light {0%,88%,100%{opacity:0;transform:scale(.65)}2%,84%{opacity:1;transform:scale(1)}}
+@keyframes shine {0%,8%,14%,100%{opacity:0}10%{opacity:.68}}
+@keyframes noise {0%,85%,100%{opacity:1}2%,81%{opacity:0}}
+@keyframes streak {0%,14%,89%,100%{opacity:0}16%{opacity:1;transform:scale(1.16)}18%,85%{opacity:1;transform:scale(1)}}</style>
+<rect x="1" y="1" width="293" height="92" rx="19" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="flip" style="--d:0ms"><g transform="translate(51 30) scale(1.4166666666666667)"><g fill="none" stroke="#E1141A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></g></g><text x="101" y="57" font-size="27" text-anchor="start" fill="#1E0B0C">Portfolio</text></g>
+</svg>

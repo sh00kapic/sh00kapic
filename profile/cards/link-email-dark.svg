@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="94" viewBox="0 0 295 94" role="img">
+<title>Email pro@cedricroulof.com</title>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAOAAA8AAAAABugAAAMnAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYATBEICoMwgmkLEgABNgIkAyAEIAWEHAcgG4oFyB6FcbMTlUql2RpzxWM44uH9/fTc98sky66yjW+mAOPnSZJe5uqnpwwav0w58qG8/DeT3SKpkZJIlyngU7/Ao8Qr0QD/zbynTtWMdZ4AJU8SimEu9BfL1nw0lO5JYwGVYGuvVF3iAUlBa72CyX5nrbYZExc97ugxJ0nuMeNOFqAGIBBSBEGuCCps6BSyl5pdDC0S4P8/YIiuXNFbjW6E7lboAR4/l8qxCFJIu5uHg8NxgcCIBxKUsTL8kf0t4BMpWrI//+5A9kO8eZCX5/eBtKSPwJgUQWihoIeAOfqgUncTwOWt0Ez0QVAMgoYBgAAkkIEeBgE9EuGgQgtFpRCIWv4DxZqTtDa0shUIQIE4HqsPKAFaoAgewTOoHVig/x0hNVuO1XfX4aS60CENJbt7ZOI+x/XCa+zMFQv2vl496y5ohbBe43dKZ90nhJ05gvFzhGNYoks56Lph19GXjB+NIHB5CUYTt6cb+KjSCjOxk53Z/lquZ46RiePcrKMYX9WjA8rY89ZK65exSnzULmkoz8lvLKtbEOBZ5+81ndepldVfUS3vkpX2djYYh8VUpbqUhaWGe6fOc//j6jGK3KuTRdtFiyN7GzG6zvX0ygk+c1B087F3ttshImwppJt89nP18PFPjRGcX/uFegVFZsdvUq2znWdhsdZ2fek6u7UFG40DvJ5cFvMOS1xcljjwi0GXkIACzTYMgGNIK8YABKSN5PvKDVfq9KO/ajHMB+Dr1taVrf3RjU8/o/470vK3fQUUEPCLIECD+2eyAAQbpdWoFLwKj6RzcZt7CgPfIKBkAS2HaURPy1BQMYpBctqAV68UEL4OA0rPVsCIpR6X2EDKSq6kwZtjFQFqzADXp9l4G4AF59q0ELTK0E3QTCRTRkGkotYtk0K3RJ0EolZdcrRp1cZHEYUWokRtmsmVUujURaSkvEC+AgUIoOWLkilRVCZeuJtKj2aCzpDHD3m+P0mbdgM6t0nzAvkL4hUvuGKAPJSvs6YbKcii7Ql6dFNr2zTguWdCfDrtukTy40dF1E2tRwNfMm1a+H0wr98JQg8M1vavEAgCAAA=) format("woff2");font-weight:600}
+text{font-family:JB,"Courier New",monospace;font-weight:600;font-variant-ligatures:none}
+.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .pop,.line,.flip,.rise,.draw,.shine,.light,.streak,.noise {
+    animation:pop 12s cubic-bezier(.26,.65,.32,1) var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .line{animation-name:line}
+  .flip{animation-name:flip}
+  .rise{animation-name:rise}
+  .draw{animation-name:draw;transform-origin:top}
+  .shine{animation-name:shine}
+  .light{animation-name:light}
+  .streak{animation-name:streak}
+  .noise{animation-name:noise}
+}
+@keyframes pop {0%,89%,100%{opacity:0;transform:scale(.23)}2.7%,85%{opacity:1;transform:scale(1)}}
+@keyframes line {0%,90%,100%{opacity:0;transform:translateY(7px)}3%,85%{opacity:1;transform:translateY(0)}}
+@keyframes flip {0%,90%,100%{opacity:0;transform:scaleX(0)}3.5%,85%{opacity:1;transform:scaleX(1)}}
+@keyframes rise {0%,89%,100%{opacity:0;transform:translateY(-28px)}2.8%,85%{opacity:1;transform:translateY(0)}}
+@keyframes draw {0%,89%,100%{transform:scaleY(0)}2%,85%{transform:scaleY(1)}}
+@keyframes light {0%,88%,100%{opacity:0;transform:scale(.65)}2%,84%{opacity:1;transform:scale(1)}}
+@keyframes shine {0%,8%,14%,100%{opacity:0}10%{opacity:.68}}
+@keyframes noise {0%,85%,100%{opacity:1}2%,81%{opacity:0}}
+@keyframes streak {0%,14%,89%,100%{opacity:0}16%{opacity:1;transform:scale(1.16)}18%,85%{opacity:1;transform:scale(1)}}</style>
+<rect x="1" y="1" width="293" height="92" rx="19" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="--d:405ms"><g transform="translate(83 30) scale(1.4166666666666667)"><g fill="none" stroke="#FF5A5E" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="4" width="21" height="16" rx="3"/><path d="M2.5 6l9.5 7 9.5-7"/></g></g><text x="133" y="57" font-size="27" text-anchor="start" fill="#FBF3EC">Email</text></g>
+</svg>

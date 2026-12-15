@@ -1,0 +1,168 @@
+{
+  "username": "sh00kapic",
+  "name": "Cédric Roulof",
+  "displayName": "CÉDRIC",
+  "role": "Full-stack & systems developer",
+  "location": "Paris, France",
+  "origin": "Réunion Island",
+  "about": [
+    {
+      "message": "build CoreTrace’s UI for C and C++ analysis",
+      "date": "now"
+    },
+    {
+      "message": "give Docker labs persistent workspaces in RangeDock",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "write a 64-bit virtual machine and its assembler",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "ship Ace, a desktop chat app built with Rust and React",
+      "date": "Jul 2026"
+    },
+    {
+      "message": "win Innov4Safe with my team’s cyclone reporting tool",
+      "date": "Nov 2024"
+    },
+    {
+      "message": "start studying computer science at Epitech",
+      "date": "Sep 2022"
+    }
+  ],
+  "stack": [
+    [
+      "C",
+      "C"
+    ],
+    [
+      "C++",
+      "Cplusplus"
+    ],
+    [
+      "Rust",
+      "Rust"
+    ],
+    [
+      "Python",
+      "Python"
+    ],
+    [
+      "TypeScript",
+      "Typescript"
+    ],
+    [
+      "React",
+      "React"
+    ],
+    [
+      "Node.js",
+      "Nodedotjs"
+    ],
+    [
+      "Tauri",
+      "Tauri"
+    ],
+    [
+      "LLVM",
+      "Llvm"
+    ],
+    [
+      "CMake",
+      "Cmake"
+    ],
+    [
+      "Linux",
+      "Linux"
+    ],
+    [
+      "Git",
+      "Git"
+    ],
+    [
+      "Docker",
+      "Docker"
+    ],
+    [
+      "PostgreSQL",
+      "Postgresql"
+    ],
+    [
+      "Bash",
+      "Gnubash"
+    ],
+    [
+      "Swift",
+      "Swift"
+    ]
+  ],
+  "projects": [
+    {
+      "name": "RangeDock",
+      "repo": "rangedock",
+      "description": "Reopen a Docker lab by name and pick up where you left off.",
+      "language": "Python",
+      "color": "#4386c1",
+      "tags": [
+        "Docker",
+        "CLI"
+      ]
+    },
+    {
+      "name": "TinyVM",
+      "repo": "TinyVM",
+      "description": "Assemble and run programs on a 64-bit CPU I designed from scratch.",
+      "language": "C++",
+      "color": "#f34b7d",
+      "tags": [
+        "Bytecode",
+        "CMake"
+      ]
+    },
+    {
+      "name": "Ace",
+      "repo": "Ace",
+      "description": "Chat with AI, attach files and dictate messages in a desktop overlay.",
+      "language": "Rust",
+      "color": "#d88a61",
+      "tags": [
+        "Tauri",
+        "React"
+      ]
+    },
+    {
+      "name": "ASCII_Art",
+      "repo": "ASCII_Art",
+      "description": "Turn video files or a live webcam feed into text in your terminal.",
+      "language": "C++",
+      "color": "#f34b7d",
+      "tags": [
+        "OpenCV",
+        "Video"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "icon": "Globe",
+      "url": "https://cedricroulof.com/"
+    },
+    {
+      "name": "GitHub",
+      "icon": "Github",
+      "url": "https://github.com/sh00kapic"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "Linkedin",
+      "url": "https://www.linkedin.com/in/c%C3%A9dric-roulof-494026258/"
+    },
+    {
+      "name": "Email",
+      "icon": "Mail",
+      "url": "mailto:pro@cedricroulof.com"
+    }
+  ]
+}

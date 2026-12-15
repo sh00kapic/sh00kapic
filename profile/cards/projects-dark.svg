@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="88" viewBox="0 0 1280 88" role="img">
+<title>Selected projects</title>
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAVoAA8AAAAACkAAAAUPAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVDYAgQARCAqJDIcuCyYAATYCJANIBCAFhBwHIBs3CMgehem2yB/5SK4rckhby1l2GGwtgspmldXSKVbTB4DkPZEU72kfzAPynjwkF4At8gj19zr1KUComEkmDAAryj/rm+QgbCkRjTy2a2AtjR17ndv/APBM/+eY6f7WujewFh7NcG+UaW2RFJk6sIH0ZVBEYYEU2AEd4AHwLbU7MHsRz/Yg0BaQlAV66IqKUFUVsnZCoNBXFWLp8tZeSFOG5v8wQB5OJOGzBWfp+RjkwBR9Oe30vSSTGikJrFk79tPFQpCo8ljDhqsXA3jFQIulf//fw/oDQzEQiGtff0wanj7DQMlCaJHQFYGhEm46wc4TOHU9HSE6CElJSNHxAEiK0gIeLEh/Z5KzQHd5ElUMpMRAgkKi4uYtNgUCTOTMHtn9csMVl9O86qILzhd4LG3tt6wiRFMdQGeAofmZ4iSIV9AT6ApASFLTdGXUdMK/VqJ/74wB7Yv2Izvn9GzffVxhdrntocZHH0XUP/44t364LePqe0XjHWrv4r73B2R+8MGA5UPagoTX+5j3EPVp+h3bCL7MyxE7ijG1vaIheczL6Lw9l1uG3a3vc8mWsZFLRbRL2RwuyK/wJ8TkNlnuWd9dpJ6csU1Fqf5I0Xgo12m4pPuD7VvLt20hH3m4YEBwmv5RxTYjE5AZs1VVQIJt3f0zL7yan+KsvzS9/0DxmOBVGC4+VxSNFxZ4dlrf/r7aB0U7zj/58+TIsiLVcpb3510XHu119W2fkcy9e4h2zjReivrLufVFtRcmpC8/rjdPek4snjmRXUs9WsEJu69XnNYav5pOGL8ZtacV8wm7b8Egry49ZqAm3ScWRlxs9AemK9fP9Mptz81KLjKXteyWnnJ/re2EhXppLf0DLjx+5IHRF0Va4ljvHc/6Jl8fHZ+MThJtnw+/aM9OL+Lk9fIudmy01KJdMzLGNa0+ZGJMIWg//aXn0ame71+c1v342funXjKc/362N/HITXNBoIbTjUV/1cOlSk29gxb8Vpvkemur++6Ja/1OlpXdqL7Vf63/DYrYXAjGtCw7qqcmvUcWEy42BOoZSvAcRTDXhAyXqSPmSwb9I/MR6jFsePyz63D5Ee/GFn/PVHzy0gLFeKfO7Jf/r/dI74Ta5VPtJzdMJ6jDOu1R4wnjUTg8nMPVPPdQ+3DbEIrQopUa81Gdfp0ahtKWebtFBr9qQZY7YozmH9n/zv1l1d3ttq5sapvuYURDuCN5yQ2i90KRcpustqOG9P3tdq1t7mQHMLDr+npbqi/ic5euv/TRqYNqynQB+/mkcCnSf6P9pEU5d57uX3w3DI52DblDIL9beI6sOy8Unq8jz0EaLhkVnTopdOqOdkEGrAdpXKmjnubiw/QsBNL08p0/ofqJ3Lm/pSWWvofP33vgCor/7J2f/7I1eWkntFJFAsHvxcXcAfz/RT0QPFfntNMwUTW70Ippx/SoKBg6YQoaQQVyOPaTAF8KdHZaiydUjjhYSULhTomiXMULviupYbx31KS9B6gl87GV5WFqG721UyrG4gUFbXXH0AFTvO+OMrAZJ4oW02QeLQJjDECwINa8Zsg8r1k0LGZOG04MR6kHEoV5cSKm9UNmzcHWR0k6KjpaWmvwbJp52baE7umCFkTQZhdpSMmcTPfhxK2YfYyHpKMJDaTeFqAitjN0mqWeEIRZavBYSD0szuwkhWTL7ebFzbFSUwvCg9+3YIoKgxOlPqBR9RdYpBJ5nDURHRAAAA==) format("woff2");font-weight:600}
+text{font-family:JB,"Courier New",monospace;font-weight:600;font-variant-ligatures:none}
+.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .pop,.line,.flip,.rise,.draw,.shine,.light,.streak,.noise {
+    animation:pop 12s cubic-bezier(.26,.65,.32,1) var(--d,0ms) infinite both;
+    transform-box:fill-box;transform-origin:center
+  }
+  .line{animation-name:line}
+  .flip{animation-name:flip}
+  .rise{animation-name:rise}
+  .draw{animation-name:draw;transform-origin:top}
+  .shine{animation-name:shine}
+  .light{animation-name:light}
+  .streak{animation-name:streak}
+  .noise{animation-name:noise}
+}
+@keyframes pop {0%,89%,100%{opacity:0;transform:scale(.23)}2.7%,85%{opacity:1;transform:scale(1)}}
+@keyframes line {0%,90%,100%{opacity:0;transform:translateY(7px)}3%,85%{opacity:1;transform:translateY(0)}}
+@keyframes flip {0%,90%,100%{opacity:0;transform:scaleX(0)}3.5%,85%{opacity:1;transform:scaleX(1)}}
+@keyframes rise {0%,89%,100%{opacity:0;transform:translateY(-28px)}2.8%,85%{opacity:1;transform:translateY(0)}}
+@keyframes draw {0%,89%,100%{transform:scaleY(0)}2%,85%{transform:scaleY(1)}}
+@keyframes light {0%,88%,100%{opacity:0;transform:scale(.65)}2%,84%{opacity:1;transform:scale(1)}}
+@keyframes shine {0%,8%,14%,100%{opacity:0}10%{opacity:.68}}
+@keyframes noise {0%,85%,100%{opacity:1}2%,81%{opacity:0}}
+@keyframes streak {0%,14%,89%,100%{opacity:0}16%{opacity:1;transform:scale(1.16)}18%,85%{opacity:1;transform:scale(1)}}</style>
+<rect x="1" y="1" width="1278" height="86" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="line" style="--d:0ms"><rect x="38" y="35" width="17" height="17" rx="4" fill="#E1141A"/><text x="71" y="53" font-size="30" text-anchor="start" fill="#FBF3EC">projects</text><text x="1242" y="52" font-size="22" text-anchor="end" fill="#A98F8B">git remote -v</text></g>
+</svg>
