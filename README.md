@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Past year — 840 commits, 91 PRs, 137 issues. 6 stars on original projects, 22 public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Language share by bytes, excluding forks and profile files. C# 54%, JavaScript 25%, C++ 5%, Python 4%, HTML 4%, Other 8%."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Past year — 840 commits, 91 PRs, 140 issues. 6 stars on original projects, 22 public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Language share by bytes, excluding forks and profile files. C# 54%, JavaScript 25%, C++ 5%, Python 5%, HTML 4%, Other 7%."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Dec 21, 2025 – Dec 22, 2026. 2,666 contributions. Current streak 0 days. Longest streak 16 days (Oct 7 – Oct 22)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="Dec 21, 2025 – Dec 23, 2026. 2,670 contributions. Current streak 1 day. Longest streak 16 days (Oct 7 – Oct 22)."></picture>
 </p>
 
 <p align="center">
